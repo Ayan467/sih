@@ -476,10 +476,11 @@
   </nav>
 
   <!-- Welcome Section (Common to all pages) -->
-  <section class="container">
-    <h2>Welcome back <span style="color:#15803d;">Priyasha!</span> 🎉</h2>
-    <p style="margin-top:6px;color:#555;">How are you feeling today? Let's take care of your mental wellbeing together.</p>
-  </section>
+  
+<section class="container">
+  <h2>Welcome back <span style="color:#15803d;">viewers!</span> 🎉</h2>
+  <p style="margin-top:6px;color:#555;">How are you feeling today? Let's take care of your mental wellbeing together.</p>
+</section>
 
   <!-- ===== KNOWLEDGE CENTER PAGE ===== -->
   <div class="page-section active" id="gyaan-kendra-page">
